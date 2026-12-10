@@ -25,14 +25,15 @@ const {
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImageUrl = ogImage && new URL(ogImage.path, Astro.site).href;
 
-// Fonts are self-hosted, so Google Fonts origins from the legacy policy are dropped.
+// Fonts are self-hosted, so Google Fonts origins from the legacy policy are dropped,
+// as are Product Hunt badge images, which the site no longer embeds.
 // Dev mode skips the policy because the Vite dev server needs inline scripts and websockets.
 const csp = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self'",
-  "img-src 'self' data: https://api.producthunt.com https://heykaan.dev",
+  "img-src 'self' data: https://heykaan.dev",
   "connect-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",
@@ -46,7 +47,6 @@ const csp = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content={csp} />}
-    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
 
     <title>{title}</title>

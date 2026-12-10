@@ -49,7 +49,7 @@ public/          Files copied unchanged: CNAME, robots.txt, sitemap.xml,
 
 ## Development
 
-Requires Node.js 22.19.0 or later (`package.json` `engines`); `.nvmrc` pins 22.23.3.
+Requires Node.js 22.22.0 or later (`package.json` `engines`); `.nvmrc` pins 22.23.3.
 
 ```sh
 npm install

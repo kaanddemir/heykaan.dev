@@ -2,11 +2,14 @@ import type { Project } from '../types/project';
 import tarifeaiScreenshot from '../assets/projects/tarifeai-screenshot.png';
 import spectraScreenshot from '../assets/projects/spectra-screenshot.png';
 import applypilotScreenshot from '../assets/projects/applypilot-screenshot.png';
+import vosliScreenshot from '../assets/projects/vosli-screenshot.png';
 
 // Content carried over unchanged from the legacy homepage (Featured Projects).
 // Screenshots are captured from the running apps: ApplyPilot with fictional
 // demo data, TarifeAI in its initial state (refreshed 2026-10-16), Spectra
 // reviewing a public-domain dashcam clip with plates and VIN blurred (2026-10-21).
+// Vosli 2.0.0 (dc07822) with 24 demo German words imported through its own
+// paste import (2026-12-10).
 export const featuredProjects: Project[] = [
   {
     name: 'TarifeAI',
@@ -31,6 +34,18 @@ export const featuredProjects: Project[] = [
       alt: 'Spectra review screen for a highway dashcam clip, with two tracked trucks and lane lines overlaid on the video, a rapid approach proposal marked uncertain, and the event timeline.',
     },
     primaryLink: { label: 'GitHub', href: 'https://github.com/kaanddemir/spectra-vision' },
+  },
+  {
+    name: 'Vosli',
+    tagline: 'Vocabulary learning app',
+    description:
+      'Learn German or English vocabulary with flashcards, typing and listening practice, and smart reviews scheduled by spaced repetition. Import your own word lists and study offline, with no account needed.',
+    media: {
+      kind: 'screenshot',
+      src: vosliScreenshot,
+      alt: 'Vosli Today screen with 24 German words, Smart Review, Free Practice and Import buttons, and the fox mascot in front of a Berlin skyline under black, red and gold bunting.',
+    },
+    primaryLink: { label: 'GitHub', href: 'https://github.com/kaanddemir/vosli' },
   },
   {
     name: 'ApplyPilot',
